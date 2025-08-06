@@ -13,39 +13,52 @@
       <ext:UBLExtension>
          <ext:ExtensionContent>
             <sts:DianExtensions>
+
                <sts:InvoiceControl>
-                  <sts:InvoiceAuthorization>18760000001</sts:InvoiceAuthorization>
+                  <sts:InvoiceAuthorization>$InvoiceAuthorization</sts:InvoiceAuthorization>
                   <sts:AuthorizationPeriod>
-                     <cbc:StartDate>2019-01-19</cbc:StartDate>
-                     <cbc:EndDate>2030-01-19</cbc:EndDate>
+                     <cbc:StartDate>$StartDate</cbc:StartDate>
+                     <cbc:EndDate>$EndDate</cbc:EndDate>
                   </sts:AuthorizationPeriod>
                   <sts:AuthorizedInvoices>
                      <sts:Prefix>SETP</sts:Prefix>
-                     <sts:From>990000000</sts:From>
-                     <sts:To>995000000</sts:To>
+                     <sts:From>$From</sts:From>
+                     <sts:To>$To</sts:To>
                   </sts:AuthorizedInvoices>
                </sts:InvoiceControl>
+
                <sts:InvoiceSource>
+
                   <cbc:IdentificationCode listAgencyID="6"
                      listAgencyName="United Nations Economic Commission for Europe"
                      listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode>
+                  
                   </sts:InvoiceSource>
+
                <sts:SoftwareProvider>
+
                   <sts:ProviderID schemeAgencyID="195"
                      schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)"
-                     schemeID="0" schemeName="31">800197268</sts:ProviderID>
+                     schemeID="0" schemeName="31">$ProviderID</sts:ProviderID>
+
                   <sts:SoftwareID schemeAgencyID="195"
                      schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">
-                     56f2ae4e-9812-4fad-9255-08fcfcd5ccb0</sts:SoftwareID>
+                     $SoftwareID</sts:SoftwareID>
+
                </sts:SoftwareProvider>
+
                <sts:SoftwareSecurityCode schemeAgencyID="195"
                   schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">
-                  a8d18e4e5aa00b44a0b1f9ef413ad8215116bd3ce91730d580eaed795c83b5a32fe6f0823abc71400b3d59eb542b7de8</sts:SoftwareSecurityCode>
+                  $SoftwareSecurityCode</sts:SoftwareSecurityCode>
+
                <sts:AuthorizationProvider>
+
                   <sts:AuthorizationProviderID schemeAgencyID="195"
                      schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)"
-                     schemeID="4" schemeName="31">800197268</sts:AuthorizationProviderID>
+                     schemeID="4" schemeName="31">$AuthorizationProviderID</sts:AuthorizationProviderID>
+
                </sts:AuthorizationProvider>
+
                <sts:QRCode />
             </sts:DianExtensions>
          </ext:ExtensionContent>
@@ -107,6 +120,7 @@
                </cac:AddressLine>
                <cac:Country>
                   <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+
                   <cbc:Name languageID="es">Colombia</cbc:Name>
                </cac:Country>
             </cac:RegistrationAddress>
@@ -140,15 +154,15 @@
          </cac:PartyName>
          <cac:PhysicalLocation>
             <cac:Address>
-               <cbc:ID>11001</cbc:ID>
-               <cbc:CityName>Bogotá, D.c. </cbc:CityName>
-               <cbc:CountrySubentity>Bogotá</cbc:CountrySubentity>
-               <cbc:CountrySubentityCode>11</cbc:CountrySubentityCode>
+               <cbc:ID>$ID</cbc:ID>
+               <cbc:CityName>$CityName </cbc:CityName>
+               <cbc:CountrySubentity>$CountrySubentity</cbc:CountrySubentity>
+               <cbc:CountrySubentityCode>$CountrySubentityCode</cbc:CountrySubentityCode>
                <cac:AddressLine>
-                  <cbc:Line>CARRERA 8 No 20-14/40</cbc:Line>
+                  <cbc:Line>$Line</cbc:Line>
                </cac:AddressLine>
                <cac:Country>
-                  <cbc:IdentificationCode>CO</cbc:IdentificationCode>
+                  <cbc:IdentificationCode>$IdentificationCode</cbc:IdentificationCode>
                   <cbc:Name languageID="es">Colombia</cbc:Name>
                </cac:Country>
             </cac:Address>
@@ -158,7 +172,7 @@
             <cbc:CompanyID schemeAgencyID="195"
                schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)"
                schemeID="3" schemeName="31">900108281</cbc:CompanyID>
-            <cbc:TaxLevelCode listName="05">R-99-PN</cbc:TaxLevelCode>
+            <cbc:TaxLevelCode listName="05">$company_id.partner_id.tax_responsibility</cbc:TaxLevelCode>
             <cac:TaxScheme>
                <cbc:ID>01</cbc:ID>
                <cbc:Name>IVA</cbc:Name>
